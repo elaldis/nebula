@@ -1,0 +1,163 @@
+/* --- ESTÉTICA APPLE PARA CARRITO --- */
+:root {
+    --apple-bg: #f5f5f7;
+    --apple-card: #ffffff;
+    --apple-text: #1d1d1f;
+    --apple-grey: #86868b;
+    --gold-nebula: #c5a059;
+}
+
+body.bg-cart {
+    background-color: var(--apple-bg);
+    color: var(--apple-text);
+    font-family: 'Montserrat', sans-serif;
+}
+.logo{
+    text-decoration: none;
+    font-size: 24px;
+    color: #000;
+}
+.logo:hover{
+    color: var(--gold);
+}
+
+.cart-page {
+    padding: 10rem 5% 5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.cart-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 3rem;
+    letter-spacing: -1px;
+}
+
+.cart-content {
+    display: grid;
+    grid-template-columns: 1.8fr 1fr;
+    gap: 3rem;
+}
+
+/* Tarjetas de Producto Estilo iOS */
+.cart-item {
+    display: flex;
+    gap: 2rem;
+    background: var(--apple-card);
+    padding: 1.5rem;
+    margin-bottom: 1.2rem;
+    border-radius: 22px; /* Squircle style */
+    box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+    border: 1px solid rgba(0,0,0,0.02);
+    transition: transform 0.3s ease;
+    align-items: center;
+}
+
+.cart-item:hover {
+    transform: scale(1.01);
+}
+
+.cart-item img {
+    width: 110px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.item-info h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    margin-bottom: 0.3rem;
+}
+
+.item-info p {
+    color: var(--gold-nebula);
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.btn-remove {
+    background: #fff1f1;
+    color: #ff3b30; /* Rojo Apple */
+    border: none;
+    padding: 8px 15px;
+    border-radius: 10px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-top: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-remove:hover {
+    background: #ff3b30;
+    color: white;
+}
+
+/* Resumen Lateral */
+.cart-summary {
+    background: var(--apple-card);
+    padding: 2.5rem;
+    border-radius: 28px;
+    position: sticky;
+    top: 120px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.04);
+    border: 1px solid rgba(0,0,0,0.02);
+}
+
+.cart-summary h3 {
+    font-size: 1.6rem;
+    margin-bottom: 1.5rem;
+}
+
+.summary-line {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    color: var(--apple-grey);
+}
+
+.summary-line.total {
+    border-top: 1px solid #eee;
+    padding-top: 1.5rem;
+    margin-top: 1.5rem;
+    font-size: 1.4rem;
+    color: var(--apple-text);
+    font-weight: 700;
+}
+
+.btn-checkout {
+    width: 100%;
+    background: var(--apple-text);
+    color: white;
+    padding: 1.2rem;
+    border-radius: 16px;
+    border: none;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 1.5rem;
+    transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-checkout:hover {
+    background: #000;
+    transform: scale(1.02);
+}
+
+.continue-shopping{text-decoration: none; 
+    text-align: center; 
+    margin-left: 1.6dvh; 
+    padding-top:4%; display: block; 
+    color: var(--gold-nebula);
+    font-size: 20px;
+}
+.continue-shopping:hover{
+    font-size: 22px;
+}
+
+@media (max-width: 900px) {
+    .cart-content { grid-template-columns: 1fr; }
+}
